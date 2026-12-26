@@ -1,0 +1,100 @@
+{
+ "maze": 2,
+ "dots": 240,
+ "energizers": 4,
+ "tunnel_rows": [
+  1,
+  23
+ ],
+ "tunnel_entrances": {
+  "1": [
+   6,
+   21
+  ],
+  "23": [
+   3,
+   24
+  ]
+ },
+ "ghost_slow_cells": {
+  "1": [
+   23,
+   24,
+   25,
+   26,
+   27
+  ],
+  "7": [
+   0
+  ],
+  "15": [
+   6,
+   13
+  ],
+  "17": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   20,
+   21,
+   22
+  ],
+  "23": [
+   25,
+   26,
+   27
+  ]
+ },
+ "colour_codes": {
+  "16": {
+   "wall_fill": "#47b8ff",
+   "wall_stroke": "#dedeff",
+   "pellet": "#ffff00"
+  }
+ },
+ "fruit_entrances": [
+  {
+   "start_y": 212,
+   "start_x": 228,
+   "path": "<<<<^^^<<<<<<<<^^^<"
+  },
+  {
+   "start_y": 212,
+   "start_x": -4,
+   "path": ">>>>^^^>>>>>>>>vvv>>>>>^^^^^^<"
+  },
+  {
+   "start_y": 36,
+   "start_x": -4,
+   "path": ">>>>>>>vvv>>>vvvvvvv>>>>>>>>>vvvvvv<<<"
+  },
+  {
+   "start_y": 36,
+   "start_x": 228,
+   "path": "<<<<<<<vvv<<<vvvvvvvvvvvvv<<<"
+  }
+ ],
+ "fruit_exits": [
+  "vvv>>>>>>>>vvv>>>>",
+  "vvvvvv<<<<<^^^<<<<<<<<vvv<<<<",
+  "<<<<<<<^^^^^^^^^^^^^<<<^^^<<<<<<<",
+  "vvv>>>>>^^^^^^^^^^>>>>>^^^^^^<<<<<^^^>>>>>>>"
+ ],
+ "pen_path": "<<<<<<^^^^^^>>>>>>>>>vvvvvv<<",
+ "ghost_turn_constraints": [],
+ "walkable": 316,
+ "name": "Ms. Pac-Man maze 2",
+ "wall_art": {
+  "source_frames": [
+   "a19",
+   "a21",
+   "a23"
+  ],
+  "pixels": 15092,
+  "fill": 10356,
+  "stroke": 4736
+ }
+}

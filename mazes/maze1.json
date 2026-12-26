@@ -1,0 +1,87 @@
+{
+ "maze": 1,
+ "dots": 220,
+ "energizers": 4,
+ "tunnel_rows": [
+  8,
+  17
+ ],
+ "tunnel_entrances": {
+  "8": [
+   3,
+   24
+  ],
+  "17": [
+   3,
+   24
+  ]
+ },
+ "ghost_slow_cells": {
+  "8": [
+   0,
+   1,
+   2,
+   25,
+   26,
+   27
+  ],
+  "17": [
+   0,
+   1,
+   2,
+   25,
+   26,
+   27
+  ]
+ },
+ "colour_codes": {
+  "1d": {
+   "wall_fill": "#FFB8AE",
+   "wall_stroke": "#FF0000",
+   "pellet": "#dedeff"
+  }
+ },
+ "fruit_entrances": [
+  {
+   "start_y": 164,
+   "start_x": 228,
+   "path": "<<<<vvv<<<<<<<<<^^^"
+  },
+  {
+   "start_y": 164,
+   "start_x": -4,
+   "path": ">>>>vvvvvv>>>>>>>>>>>>>>>^^^<<<^^^"
+  },
+  {
+   "start_y": 92,
+   "start_x": -4,
+   "path": ">>>>^^^^>>>vvvv>>>vvv>>>>>>>>>vvvvvv<<<"
+  },
+  {
+   "start_y": 92,
+   "start_x": 228,
+   "path": "<<<<vvvvvvvvv<<<^^^<<<vvv<<<"
+  }
+ ],
+ "fruit_exits": [
+  "<vvv>>>>>>>>>^^^>>>>",
+  "<<<<vvv<<<<<<<<<^^^<<<<",
+  "<<<<<<<^^^^^^<<<<<<^^^<<<<",
+  "<vvv>>>>>>>>>^^^^^^^^^^^^>>>>"
+ ],
+ "pen_path": "<<<<<<^^^^^^>>>>>>>>>vvvvvv<<",
+ "ghost_turn_constraints": [],
+ "walkable": 308,
+ "name": "Ms. Pac-Man maze 1",
+ "wall_art": {
+  "source_frames": [
+   "a18",
+   "a25",
+   "a28",
+   "a32"
+  ],
+  "pixels": 14796,
+  "fill": 10164,
+  "stroke": 4632
+ }
+}

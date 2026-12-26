@@ -1,0 +1,38 @@
+Pac-Man (1980) playfield, copied verbatim from pacman_reference.c
+game_init_playfield(): 31 rows x 28 columns, arcade screen rows 3..33.
+This is Pac-MAN, not Ms. Pac-Man -- it exists only so the tests can prove that the
+rules we derive from a grid reproduce the constants the original ROM hardcodes
+(tunnel columns, red-zone rows). Do not edit it.
+
+Glyphs: '.' dot  'P' energizer  ' ' void  every other character is wall or door.
+0UUUUUUUUUUUU45UUUUUUUUUUUU1
+L............rl............R
+L.ebbf.ebbbf.rl.ebbbf.ebbf.R
+LPr  l.r   l.rl.r   l.r  lPR
+L.guuh.guuuh.gh.guuuh.guuh.R
+L..........................R
+L.ebbf.ef.ebbbbbbf.ef.ebbf.R
+L.guuh.rl.guuyxuuh.rl.guuh.R
+L......rl....rl....rl......R
+2BBBBf.rzbbf rl ebbwl.eBBBB3
+     L.rxuuh gh guuyl.R     
+     L.rl          rl.R     
+     L.rl mjs--tjn rl.R     
+UUUUUh.gh i      q gh.gUUUUU
+      .   i      q   .      
+BBBBBf.ef i      q ef.eBBBBB
+     L.rl okkkkkkp rl.R     
+     L.rl          rl.R     
+     L.rl ebbbbbbf rl.R     
+0UUUUh.gh guuyxuuh gh.gUUUU1
+L............rl............R
+L.ebbf.ebbbf.rl.ebbbf.ebbf.R
+L.guyl.guuuh.gh.guuuh.rxuh.R
+LP..rl.......  .......rl..PR
+6bf.rl.ef.ebbbbbbf.ef.rl.eb8
+7uh.gh.rl.guuyxuuh.rl.gh.gu9
+L......rl....rl....rl......R
+L.ebbbbwzbbf.rl.ebbwzbbbbf.R
+L.guuuuuuuuh.gh.guuuuuuuuh.R
+L..........................R
+2BBBBBBBBBBBBBBBBBBBBBBBBBB3

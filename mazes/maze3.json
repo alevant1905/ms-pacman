@@ -1,0 +1,85 @@
+{
+ "maze": 3,
+ "dots": 238,
+ "energizers": 4,
+ "tunnel_rows": [
+  9
+ ],
+ "tunnel_entrances": {
+  "9": [
+   1,
+   26
+  ]
+ },
+ "ghost_slow_cells": {},
+ "colour_codes": {
+  "14": {
+   "wall_fill": "#de9751",
+   "wall_stroke": "#dedeff",
+   "pellet": "#ff0000"
+  },
+  "18": {
+   "wall_fill": "#ffb8ff",
+   "wall_stroke": "#FFFF00",
+   "pellet": "#00ffff"
+  }
+ },
+ "fruit_entrances": [
+  {
+   "start_y": 100,
+   "start_x": 228,
+   "path": "<<<<<vv<<<<<vvvvvv<<<"
+  },
+  {
+   "start_y": 100,
+   "start_x": -4,
+   "path": ">>>>>vv>>>>>>>>>>>>>>vvvvvv<<<"
+  },
+  {
+   "start_y": 100,
+   "start_x": -4,
+   "path": ">>>>>vv>>>>>>>>>>>>>>vvvvvv<<<"
+  },
+  {
+   "start_y": 100,
+   "start_x": 228,
+   "path": "<<vvvvv<<<vvv<<<<<<<<"
+  }
+ ],
+ "fruit_exits": [
+  "<vvv>>>vvv>>>^^^>>>>>^^^^^^^^^^^>>",
+  "<<<<vvv<<<vvv<<<^^^<<<<<^^^^^^^^^^^<<",
+  "<<<<vvv<<<vvv<<<^^^<<<<<^^^^^^^^^^^<<",
+  "<vvv>>>vvv>>>^^^^^^<<<^^^^^^>>>>>^^>>>>>"
+ ],
+ "pen_path": "<<<<<<^^^^^^>>>>>>>>>vvvvvv<<",
+ "ghost_turn_constraints": [
+  {
+   "tile_y": 9,
+   "rules": [
+    {
+     "tile_x": 1,
+     "if_dir": "right",
+     "forbid": "down"
+    },
+    {
+     "tile_x": 26,
+     "if_dir": "left",
+     "forbid": "down"
+    }
+   ]
+  }
+ ],
+ "walkable": 328,
+ "name": "Ms. Pac-Man maze 3",
+ "wall_art": {
+  "source_frames": [
+   "a26",
+   "a27",
+   "a31"
+  ],
+  "pixels": 14924,
+  "fill": 10232,
+  "stroke": 4692
+ }
+}
