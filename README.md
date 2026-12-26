@@ -10,6 +10,11 @@ it to the spec first.
 
 ## Play it
 
+**In the browser, no install:** https://alevant1905.github.io/ms-pacman/
+(the game runs on Pyodide/WASM — click the page once to let it start, then use the keys below)
+
+Or from a clone:
+
 ```sh
 python3 main.py                  # pygame 2.5.0
 ```
@@ -65,6 +70,21 @@ python3 tools/probes/verify_attract.py docs/captures/a22.png 64 --credits 0
 python3 tools/probes/paintdecode.py                             # re-derives the tile, colour and pellet grid
 python3 tools/screenshots.py                                    # regenerates docs/img/
 ```
+
+## The browser build
+
+The web version is the *same code* compiled to WASM with [pygbag](https://pygame-web.github.io) —
+no port, no drift. `main.py` detects Pyodide (`sys.platform == 'emscripten'`) and runs its frame
+loop as an asyncio task inside pygbag's shell instead of blocking; `pygbag.ini` keeps docs, tests
+and tools out of the bundle. To rebuild and republish:
+
+```sh
+python3 -m pygbag --build --title MsPacMan main.py     # writes build/web/
+git subtree push --prefix build/web origin gh-pages    # publishes it
+```
+
+The site is served from the `gh-pages` branch at
+https://alevant1905.github.io/ms-pacman/ .
 
 ## Layout
 
